@@ -1,0 +1,387 @@
+[
+  {
+    "name": "Qutub Minar",
+    "image": "assets/Qutub_Minar_with_other_Monuments_11.jpg",
+    "desc": "Built in the 13th century, Qutub Minar is the world’s tallest brick minaret and a UNESCO World Heritage Site.",
+    "location": "Mehrauli, Delhi",
+    "embed": "https://maps.app.goo.gl/hCiZJd68bUmxWaKT7",
+    "nearbyPlaces": [
+      { "name": "Mehrauli Archaeological Park", "image": "assets/Mehrauli_Archaeological_Park,_Delhi.jpg" },
+      { "name": "Olive Bar & Kitchen", "image": "assets/nearby/Olive Bar n kitchen.jpeg" },
+      { "name": "Boheme Café", "image": "assets/nearby/boheme-bar-delhi-o6h332wjxz.webp" },
+      { "name": "Garden of Five Senses", "image": "assets/nearby/garden of five senses.jpg" }
+    ],
+    "category": "Popular",
+    "localLegend": {
+    "title": "The Shadow of Qutb and the Whispering Minar",
+    "text": "Locals say that at twilight, when the sun casts the Minar’s shadow over Mehrauli, whispers can be heard around its base — stories of Qutb-ud-din Aibak’s unfinished dreams. Some believe the Minar was meant to pierce the heavens in tribute to victory, others that it once marked the site of an ancient Vishnu temple. The tower still hums with both glory and mystery."
+    }
+  },
+  {
+    "name": "Red Fort (Lal Qila)",
+    "image": "assets/Red_Fort_in_Delhi_03-2016_img3.jpg",
+    "desc": "Constructed by Shah Jahan in 1648, the Red Fort served as the Mughal seat of power and symbol of India’s independence.",
+    "location": "Chandni Chowk, Delhi",
+    "embed": "https://maps.app.goo.gl/ywp42RAbAF1Wc9ce7",
+    "nearbyPlaces": [
+      { "name": "Chandni Chowk Market", "image": "assets/nearby/chandni-chowk-market.jpg" },
+      { "name": "Paranthe Wali Gali", "image": "assets/nearby/paranthe wali gali.jpg" },
+      { "name": "Karim’s", "image": "assets/nearby/kkarims.jpeg" },
+      { "name": "Jama Masjid", "image": "assets/Jama_Masjid_Night_View.jpg" }
+    ],
+    "category": "Popular",
+    "localLegend": {
+    "title": "The Empress’s Window",
+    "text": "Inside the marble chambers of the Red Fort, guides whisper about a queen who once waited endlessly at her jharokha for a message that never came. They say her anklets echo faintly through Diwan-e-Khas on moonlit nights — a soft clinking sound lost between the walls of time and empire."
+    }
+  },
+  {
+    "name": "Humayun’s Tomb",
+    "image": "assets/Humayun_Tomb_Front_Delhi.jpg",
+    "desc": "Commissioned in 1570, Humayun’s Tomb was the first Mughal garden-tomb in India and inspired the Taj Mahal.",
+    "location": "Nizamuddin East, Delhi",
+    "embed": "https://maps.app.goo.gl/J1hsYRqD7GYxEuGCA",
+    "nearbyPlaces": [
+      { "name": "Diggin Café", "image": "assets/nearby/diggin.jpeg" },
+      { "name": "Nizamuddin Dargah", "image": "assets/nearby/hazrat-nizamuddin-darga.jpg" },
+      { "name": "Sunder Nursery", "image": "assets/nearby/sunder-nursery-the-world.jpg" },
+      { "name": "Lodhi Garden", "image": "assets/nearby/lodhi garden.webp" }
+    ],
+    "category": "Popular",
+    "localLegend": {
+    "title": "The Emperor’s Eternal Garden",
+    "text": "It’s said that after Humayun’s fall down his library stairs, his widow Bega Begum vowed to build a monument so peaceful it would guide his soul to paradise. At dawn, the tomb’s reflection in the water channels feels almost alive — a vision of rebirth in red sandstone."
+    }
+  },
+  {
+    "name": "Agrasen ki Baoli",
+    "image": "assets/Ugrasen_ki_Baoli_in_Delhi_01.jpg",
+    "desc": "A 14th-century stepwell with arched corridors and deep stone steps, a hidden gem linked to Delhi legends.",
+    "location": "Connaught Place, Delhi",
+    "embed": "https://maps.app.goo.gl/yjjXaBSsXZPVPA6W9",
+    "nearbyPlaces": [
+      { "name": "Connaught Place Inner Circle", "image": "assets/nearby/canaught place inner circle.webp" },
+      { "name": "Janpath Market", "image": "assets/nearby/janpath-market-delhi-header-delhi-tourism.jpg.jpg" },
+      { "name": "Central Park", "image": "assets/nearby/central-park1-1.jpg" },
+      { "name": "United Coffee House", "image": "assets/nearby/united-coffee-house.jpg" },
+      { "name": "Odeon Social", "image": "assets/nearby/odeon-social-connaught-place-17.jpg" }
+    ],
+    "category": "Popular",
+    "localLegend": {
+    "title": "The Stepwell of Echoes",
+    "text": "Delhiites whisper that the Baoli once held black waters that called out to lonely hearts, drawing them deeper with unseen force. Travelers claim that after dusk, when footsteps fade, the wind carries voices from the depths — reminders that some wells hold more than water."
+    }
+  },
+  {
+    "name": "Hauz Khas Complex",
+    "image": "assets/Hauz_Khas_Complex_Madrasa_(3546821653).jpg",
+    "desc": "Dating back to the 13th century, Hauz Khas combines a historic reservoir, mosque, and tombs in a lively neighborhood.",
+    "location": "South Delhi, Delhi",
+    "embed": "https://maps.app.goo.gl/Z2AMyLonWnxVZNZz5",
+    "nearbyPlaces": [
+      { "name": "Kunzum Café", "image": "assets/nearby/kunzum-cafe.webp" },
+      { "name": "Elma’s Café", "image": "assets/nearby/elmas cafe.webp" },
+      { "name": "Coast Café", "image": "assets/nearby/coast cafe.jpg" },
+      { "name": "Deer Park", "image": "assets/nearby/deer-park2.webp" },
+      { "name": "SDA Market", "image": "assets/nearby/sda market.jpeg" },
+      { "name": "Aurobindo Market", "image": "assets/nearby/Aurobindo_Place_Market,_Delhi_1.JPG" }
+    ],
+    "category": "Popular",
+    "localLegend": {
+    "title": "The Scholar and the Lake",
+    "text": "Built by Firoz Shah Tughlaq, this lakefront complex was once a university where poets and philosophers met by lantern light. Locals say that on quiet nights, verses of forgotten Persian poetry still float across the reservoir — an echo of Delhi’s golden age of intellect and art."
+    }
+  },
+  {
+    "name": "India Gate",
+    "image": "assets/India_Gate_2014-11-01~2_edited.jpg",
+    "desc": "Built in 1931, India Gate is a 42m war memorial dedicated to Indian soldiers. Today, it is one of Delhi’s most visited landmarks.",
+    "location": "Rajpath, Delhi",
+    "embed": "https://maps.app.goo.gl/r8j7hBsVUaKjjEpH7",
+    "nearbyPlaces": [
+      { "name": "India Gate Lawns", "image": "assets/nearby/india gate lawn.webp" },
+      { "name": "Central Vista", "image": "assets/nearby/central vista.webp" },
+      { "name": "Pandara Road Restaurants", "image": "assets/nearby/pandara road restaurant.jpg" },
+      { "name": "Khan Market", "image": "assets/nearby/khan-market.jpg" }
+    ],
+    "category": "Popular",
+    "localLegend": {
+    "title": "The Flame That Never Sleeps",
+    "text": "Beneath the grand arch, the Amar Jawan Jyoti burns for soldiers who never returned. Yet guards tell of a calm presence — a soldier in colonial uniform, seen saluting near dawn before vanishing with the mist. The memorial stands as both pride and silent grief, eternal and human."
+    }
+  },
+  {
+    "name": "Lotus Temple",
+    "image": "assets/LotusDelhi.jpg",
+    "desc": "Completed in 1986, the Lotus Temple is a Baháʼí House of Worship known for its lotus-shaped architecture and openness to all faiths.",
+    "location": "Kalkaji, Delhi",
+    "embed": "https://maps.app.goo.gl/5GUjFVBuyT8zr2QX8",
+    "nearbyPlaces": [
+      { "name": "ISKCON Temple", "image": "assets/nearby/iskon temple kalkaji.jpg" },
+      { "name": "Nehru Place Market", "image": "assets/nearby/nehru place market.webp" },
+      { "name": "Epicuria Food Hub", "image": "assets/nearby/epicuria.jpeg" }
+    ],
+    "category": "Popular",
+    "localLegend": {
+    "title": "The Petals of Silence",
+    "text": "Visitors say that within the white marble petals, even the noisiest minds fall silent. Some Baháʼí elders believe the structure itself hums — resonating with collective prayer energy. Stand in the middle on a clear morning, and you may feel the faint vibration of universal peace."
+    }
+  },
+  {
+    "name": "Akshardham Temple",
+    "image": "assets/Akshardham_temple,delhi.jpg",
+    "desc": "Akshardham Temple, opened in 2005, is one of the world’s largest Hindu temple complexes, blending traditional art with Modern cultural exhibits.",
+    "location": "NH 24, New Delhi 110092",
+    "embed": "https://maps.app.goo.gl/eEkBZ4q5GnGfNniu9",
+    "nearbyPlaces": [
+      { "name": "Commonwealth Games Village", "image": "assets/nearby/commonwealth games village.jpeg" },
+      { "name": "Pacific Mall Anand Vihar", "image": "assets/nearby/pacific mall.jpg" }
+    ],
+    "category": "Popular",
+    "localLegend": {
+    "title": "A River of Light",
+    "text": "During evening aarti, thousands of diyas float on the temple waters — locals say that each flame carries a prayer answered by Swaminarayan himself. Workers who helped build the temple still speak of strange coincidences and divine signs during its construction — a living miracle in stone."
+    }
+  },
+  {
+    "name": "Jama Masjid",
+    "image": "assets/Jama_Masjid_Night_View.jpg",
+    "desc": "Completed in 1656 by Shah Jahan, Jama Masjid is India’s largest mosque, featuring grand domes, minarets, and a vast courtyard.",
+    "location": "Jama Masjid Road, Delhi",
+    "embed": "https://maps.app.goo.gl/VERDx9kRX2BpHjGQ9",
+    "nearbyPlaces": [
+      { "name": "Meena Bazaar", "image": "assets/nearby/meena bazaar.jpg" },
+      { "name": "Karim’s, Gali Kababian", "image": "assets/nearby/kkarims.jpeg" },
+      { "name": "Chawri Bazar", "image": "assets/nearby/chawri bazar.webp" }
+    ],
+    "category": "Popular",
+    "localLegend": {
+    "title": "The Last Call of the Faithful",
+    "text": "At sunset, when the azan echoes across Old Delhi, some say you can hear a second, fainter voice following the muezzin — believed to be from a long-lost imam who refused to leave his mosque even in death. The blend of faith and history here makes it feel sacred beyond time."
+    }
+  },
+  {
+    "name": "Rashtrapati Bhavan",
+    "image": "assets/Rashtrapati_Bhavan,_New_Delhi,_India.jpg",
+    "desc": "Completed in 1929, Rashtrapati Bhavan is the official residence of the President of India. It blends Mughal and European architectural styles.",
+    "location": "Raisina Hill, Delhi",
+    "embed": "https://maps.app.goo.gl/A8BVoMkeRJ9GRPiZA",
+    "nearbyPlaces": [
+      { "name": "Mughal Gardens", "image": "assets/nearby/MUGHAL-GARDEN-RASHTRAPATI-BHAVAN-1366x768.webp" },
+      { "name": "North Block & South Block", "image": "assets/nearby/north block and south block.webp" },
+      { "name": "Rajpath", "image": "assets/nearby/rajpath.jpg" },
+      { "name": "National War Memorial", "image": "assets/nearby/National_War_Memorial_in_relation_to_the_India_gate___rajpath.jpg" }
+    ],
+    "category": "Popular",
+    "localLegend": {
+    "title": "The Last Call of the Faithful",
+    "text": "At sunset, when the azan echoes across Old Delhi, some say you can hear a second, fainter voice following the muezzin — believed to be from a long-lost imam who refused to leave his mosque even in death. The blend of faith and history here makes it feel sacred beyond time."
+    }
+  },
+  {
+    "name": "Mehrauli Archaeological Park",
+    "image": "assets/Mehrauli_Archaeological_Park,_Delhi.jpg",
+    "desc": "Spread over 200 acres, Mehrauli Archaeological Park houses over 100 monuments from the Sultanate, Mughal, and British eras.",
+    "location": "Mehrauli, Delhi",
+    "embed": "https://maps.app.goo.gl/xywMYWBf7JZaAWdYA",
+    "nearbyPlaces": [
+      { "name": "Qutub Minar", "image": "assets/Qutub_Minar_with_other_Monuments_11.jpg" },
+      { "name": "Olive Bar & Kitchen", "image": "assets/nearby/Olive Bar n kitchen.jpeg" },
+      { "name": "Garden of Five Senses", "image": "assets/nearby/garden of five senses.jpg" }
+    ],
+    "category": "Hidden Gem",
+    "localLegend": {
+    "title": "The City Beneath the City",
+    "text": "Beneath the park’s ruins lie tunnels connecting forgotten sultanate homes. Locals claim that torchlight once revealed carvings of celestial dancers deep below the ground. Each ruin — from Balban’s Tomb to Jamali Kamali — seems to breathe with Delhi’s buried centuries, alive just beneath your feet."
+    }
+  },
+  {
+    "name": "Safdarjung Tomb",
+    "image": "assets/Safdarjung_Tomb_005.jpg",
+    "desc": "Safdarjung’s Tomb, built in 1754, is a late Mughal garden tomb with striking domes and arches, offering a quieter alternative to Humayun’s Tomb.",
+    "location": "Lodi Estate, Delhi",
+    "embed": "https://maps.app.goo.gl/eWEp9Scg3DXYTAHs8",
+    "nearbyPlaces": [
+      { "name": "Diggin Café", "image": "assets/nearby/diggin.jpeg" },
+      { "name": "Dilli Haat", "image": "assets/nearby/Dilli Haat.webp" },
+      { "name": "Lodhi Garden", "image": "assets/Remains_of_Fortification_in_Lodhi_Gardens.jpg" }
+    ],
+    "category": "Hidden Gem",
+    "localLegend": {
+    "title": "The Last Mughal Garden Dream",
+    "text": "Known as the “last flicker of Mughal art,” this tomb was once a secret meeting spot for poets who wrote under moonlight. Residents nearby say verses from Mir Taqi Mir’s ghazals can still be heard in the evening breeze — a melancholy echo of Delhi’s poetic soul."
+    }
+  },
+  {
+    "name": "Tughlaqabad Fort",
+    "image": "assets/Tughlaqabad_Fort_010.jpg",
+    "desc": "Built in the 14th century by Ghiyas-ud-din Tughlaq, ghlaqabad Fort is a massive ruined fort city with dramatic stone walls and bastions.",
+    "location": "Tughlaqabad, Delhi",
+    "embed": "https://maps.app.goo.gl/vFQBeXZxLNVW7fLR8",
+    "nearbyPlaces": [
+      { "name": "Asola Bhatti Wildlife Sanctuary", "image": "assets/nearby/asola bhatti wildlife sanctuary.jpeg" },
+      { "name": "Chhatarpur Temple", "image": "assets/nearby/Chattarpur_Temple.jpg" },
+      { "name": "Surajkund Lake", "image": "assets/nearby/surajkund lake.jpg" }
+    ],
+    "category": "Hidden Gem",
+    "localLegend": {
+    "title": "The Cursed Fortress",
+    "text": "Legend says saint Nizamuddin Auliya cursed Ghiyas-ud-din Tughlaq with the words 'Ya rahe ujjar, ya base Gujjar' — 'May it remain barren or be inhabited by herdsmen.' The massive fort never thrived, its stones forever abandoned. Even now, locals swear no one who spends a night there sleeps soundly."
+    }
+  },
+  {
+    "name": "Lodhi Gardens",
+    "image": "assets/Remains_of_Fortification_in_Lodhi_Gardens.jpg",
+    "desc": "Lodhi Gardens is a historic park with tombs of Lodi dynasty rulers, offering a blend of heritage architecture and natural beauty.",
+    "location": "Lodhi Road, Delhi",
+    "embed": "https://maps.app.goo.gl/RQKSQUq5ujdMnXVB6",
+    "nearbyPlaces": [
+      { "name": "Diggin Café", "image": "assets/nearby/diggin.jpeg" },
+      { "name": "Khan Market", "image": "assets/nearby/khan-market.jpg" },
+      { "name": "India Habitat Centre", "image": "assets/nearby/India_Habitat_Centre,_Delhi.jpg" },
+      { "name": "Lodhi Art District", "image": "assets/nearby/lodhi art district.jpg" }
+    ],
+    "category": "Popular",
+    "localLegend": {
+    "title": "Gardens of Restless Kings",
+    "text": "Early morning walkers speak of misty figures near the tombs, believed to be Lodi sultans wandering the lawns they once built. The garden’s blend of serenity and sadness tells the tale of rulers who fell, yet refused to leave the city they loved."
+    }
+  },
+  {
+    "name": "Purana Qila (Old Fort)",
+    "image": "assets/Purana_Qila_in_Delhi_03-2016_img1.jpg",
+    "desc": "Purana Qila, or Old Fort, has roots tracing to ancient Idraprastha. Its Mughal architecture and museum make it a significant Delhi landmark.",
+    "location": "Mathura Road, Delhi",
+    "embed": "https://maps.app.goo.gl/tiy8ysun9PybznRg6",
+    "nearbyPlaces": [
+      { "name": "National Zoological Park (Delhi Zoo)", "image": "assets/nearby/Delhi_Zoo.jpg" },
+      { "name": "Pragati Maidan", "image": "assets/nearby/pragati maidan.webp" },
+      { "name": "Old Fort Lake", "image": "assets/nearby/Lake_outside_Purana_Qila,_New_Delhi.jpg" },
+      { "name": "National Crafts Museum", "image": "assets/nearby/crafts museum.jpg" }
+    ],
+    "category": "Popular",
+    "localLegend": {
+    "title": "The Gate to Indraprastha",
+    "text": "Archaeologists claim this fort hides traces of the ancient city of Indraprastha — the Pandavas’ capital. At night, guards have heard the faint ringing of temple bells from beneath the earth, as though the old city still celebrates its long-forgotten dawn."
+    }
+  },
+  {
+    "name": "Bhuli Bhatiyari Ka Mahal – The Haunted Lodge of Ridge Road",
+    "image": "assets/The_entry_of_Bhuli_Bhatyari_Mahal.jpg",
+    "desc": "Built in the 14th century by Firoz Shah Tughlaq, this forgotten hunting lodge sits deep in Delhi Ridge. Locals whisper of eerie silences and ghostly sightings at dusk, making it one of Delhi’s most mysterious spots.",
+    "location": "Central Ridge Reserve Forest, Delhi",
+    "embed": "https://maps.app.goo.gl/5PXQhxj6vud9weaR9",
+    "nearbyPlaces": [
+      { "name": "Kamla Nehru Ridge", "image": "assets/nearby/kamla-nehru-ridge.jpg" },
+      { "name": "Karol Bagh Market", "image": "assets/nearby/karol-bagh-delhi.jpg" },
+      { "name": "Flagstaff Tower", "image": "assets/nearby/Flagstaff_Tower_4.jpg" }
+    ],
+    "category": "Hidden Gem",
+    "localLegend": {
+    "title": "The Lost Lady of the Ridge",
+    "text": "Named after Bhatiyari, a mysterious queen or caretaker, this ruin is said to echo with her grief. Locals insist a woman in old royal attire appears near the gate after sunset, silently pacing before vanishing into the forest mist. The air here feels heavy, as if time itself pauses to remember her sorrow."
+    }
+  },
+  {
+    "name": "Bijay Mandal – The Lost Fort of Kalu Sarai",
+    "image": "assets/Bijay_Mandal.jpg",
+    "desc": "A ruined circular fortress with secret staircases and watchtowers, Bijay Mandal dates back to the 14th century. Once part of Jahanpanah city, it now lies quiet, visited mostly by history lovers and photographers.",
+    "location": "Kalu Sarai, South Delhi",
+    "embed": "https://maps.app.goo.gl/n9kUQuDRm5WgH1UFA",
+    "nearbyPlaces": [
+      { "name": "Siri Fort Ruin", "image": "assets/nearby/siri-fort-featured-featured.jpg" },
+      { "name": "SDA Market", "image": "assets/nearby/sda market.jpeg" },
+      { "name": "Cafe Sandoz", "image": "assets/nearby/cafe-sandoz-safdarjung-development-area-delhi-fast-food-03l4emcj7s-250.webp" }
+    ],
+    "category": "Hidden Gem",
+    "localLegend": {
+    "title": "The Watchtower of Secrets",
+    "text": "Once a royal observatory, Bijay Mandal hides circular chambers said to be connected by underground tunnels. Residents claim that torches never stay lit in its heart — as if the air rejects intrusion. Photographers who stay late often find strange patterns of light in their photos, unexplained yet beautiful."
+    }
+  },
+  {
+    "name": "Satpula Bridge",
+    "image": "assets/Satpula_03.JPG",
+    "desc": "An ingenious 14th-century water dam built by Muhammad bin Tughlaq, Satpula once regulated water flow into Siri Fort. Today, it’s surrounded by urban chaos but still whispers the engineering brilliance of medieval Delhi.",
+    "location": "Saket, Delhi",
+    "embed": "https://maps.app.goo.gl/C5SrgNCMMYvGP87d9",
+    "nearbyPlaces": [
+      { "name": "Select Citywalk Mall", "image": "assets/nearby/Select_CIty_Walk_interior_4.JPG" },
+      { "name": "DLF Avenue Mall", "image": "assets/nearby/DLF-Avenue-Facade-Shot.jpeg" },
+      { "name": "Qila Rai Pithora Fort", "image": "assets/nearby/640px-Qila_Rai_Pithora_07.jpg" }
+    ],
+    "category": "Hidden Gem",
+    "localLegend": {
+    "title": "The Dam of Seven Arches",
+    "text": "Old villagers believed the dam’s seven arches were blessed by saints who prayed here during drought. It’s said that the water flowing through once had healing powers — children bathed in it for protection. Today, its silence hides centuries of faith and forgotten engineering brilliance."
+    }
+  },
+  {
+    "name": "Jamali Kamali Mosque & Tomb – The Sufi’s Secret",
+    "image": "assets/640px-Jamali_Kamali_Mosque_and_Tomb_of_Maulana_Jamali_Kamali_ag031.jpg",
+    "desc": "A hidden gem inside Mehrauli Archaeological Park, this mosque-tomb pair is said to house the spirits of Sufi saints Jamali and Kamali. The site blends Mughal art with eerie tranquility.",
+    "location": "Mehrauli Archaeological Park, Delhi",
+    "embed": "https://maps.app.goo.gl/2EoUvfhf1q88EZk66",
+    "nearbyPlaces": [
+      { "name": "Qutub Complex", "image": "assets/nearby/qutub_minar_complex.jpg" },
+      { "name": "Olive Bar & Kitchen", "image": "assets/nearby/Olive Bar n kitchen.jpeg" },
+      { "name": "Mehrauli Village", "image": "assets/nearby/Mehrauli village.jpeg" }
+    ],
+    "category": "Hidden Gem",
+    "localLegend": {
+    "title": "The Sufi’s Whisper",
+    "text": "The resting place of Sufi poet Jamali and his mysterious companion Kamali is often visited for blessings — but visitors claim to feel sudden chills and hear rhythmic chanting with no one around. Some say the spirits still perform night prayers, their faith immortal in the stone walls."
+    }
+  },
+  {
+    "name": "Chor Minar – The Tower of Thieves",
+    "image": "assets/Chor_Minar_iii.jpg",
+    "desc": "Built under Alauddin Khilji’s rule, this 13th-century minaret allegedly displayed the severed heads of thieves as a warning. A chilling relic now tucked quietly in Hauz Khas.",
+    "location": "Hauz Khas, Delhi",
+    "embed": "https://maps.app.goo.gl/PReyR71FuQ3j9JYr6",
+    "nearbyPlaces": [
+      { "name": "Hauz Khas Village Market", "image": "assets/nearby/Hauz-Khas-Market.webp" },
+      { "name": "Kunzum Café", "image": "assets/nearby/kunzum-cafe.webp" },
+      { "name": "Aurobindo Market", "image": "assets/nearby/Aurobindo_Place_Market,_Delhi_1.JPG" }
+    ],
+    "category": "Hidden Gem",
+    "localLegend": {
+    "title": "The Tower of Warning",
+    "text": "Once a grim symbol of justice, the Chor Minar’s 225 holes were said to display the heads of thieves during Alauddin Khilji’s rule. Locals now say the wind whistling through those same holes at night sounds like faint cries — a haunting reminder that justice once had a darker face."
+    }
+  },
+  {
+    "name": "Adham Khan’s Tomb – The Forgotten Warrior’s Rest",
+    "image": "assets/640px-Tomb_of_Adham_Khan_17.jpg",
+    "desc": "This octagonal tomb near Mehrauli Bus Terminal hides the tragic story of Adham Khan, Akbar’s general, executed for betrayal. It’s a quiet, often-overlooked marvel of Mughal architecture.",
+    "location": "Mehrauli, Delhi",
+    "embed": "https://maps.app.goo.gl/wFVHzF46hiwzZTdv6",
+    "nearbyPlaces": [
+      { "name": "Qutub Minar Complex", "image": "assets/nearby/qutub_minar_complex.jpg" },
+      { "name": "Rose Café", "image": "assets/nearby/rose-cafe.jpg" },
+      { "name": "Dada Dev Mandir", "image": "assets/nearby/dada-dev-mandir-raj-nagar-delhi-temples.avif" }
+    ],
+    "category": "Hidden Gem",
+    "localLegend": {
+    "title": "The Betrayer’s Fall",
+    "text": "After murdering Akbar’s general Atgah Khan, Adham Khan was thrown from Agra Fort twice — the second time killing him. His tomb, locals say, trembles slightly on his death anniversary. Many believe it’s his spirit trying to rise, forever burdened by guilt and betrayal."
+    }
+  },
+  {
+    "name": "Khirki Masjid – The Windowed Fortress",
+    "image": "assets/640px-Archways_of_Khirki_Masjid.jpg",
+    "desc": "Built in the 14th century by Khan-i-Jahan Junan Shah, Khirki Masjid is a unique, semi-enclosed mosque with 80 domes and 180 arches. Its lattice windows (khirkis) create a magical play of light and shadow — a hidden masterpiece lost amid South Delhi’s chaos.",
+    "location": "Khirki Village, Malviya Nagar, Delhi",
+    "embed": "https://maps.app.goo.gl/zBC1vgudzEhxkMNH6",
+    "nearbyPlaces": [
+      { "name": "Select Citywalk Mall", "image": "assets/nearby/Select_CIty_Walk_interior_4.JPG" },
+      { "name": "Champa Gali", "image": "assets/nearby/champa_gali.jpeg" },
+      { "name": "Satpula Bridge", "image": "assets/Satpula_03.JPG" }
+    ],
+    "category": "Hidden Gem",
+    "localLegend": {
+    "title": "The Mosque of a Thousand Windows",
+    "text": "In sunlight, the mosque’s latticework glows like honeycomb — but locals say it’s haunted by the prayer calls of soldiers who died protecting it. During monsoon, when thunder rolls over Malviya Nagar, the structure seems to breathe — light seeping through khirkis like the souls of the faithful returning home."
+    }
+  }
+]

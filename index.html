@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sanskriti – Explore India's Heritage</title>
+  <link rel="icon" href="assets/logo.png" type="image/png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="main-header">
+    <div class="header-left">
+     <img src="assets/logo.png" alt="Sanskriti Logo" class="logo" />
+      <div class="header-text">
+        <h1>SANSKRITI</h1>
+        <p class="tagline">Unlocking India’s Hidden Heritage</p>
+      </div>
+    </div>
+    <!-- navigation -->
+    <nav class="top-nav">
+      <a href="#" data-tab="home" class="nav-link active">Home</a>
+      <a href="#" data-tab="about" class="nav-link">About</a>
+      <a href="#" data-tab="feedback" class="nav-link">Feedback</a>
+    </nav>
+  </header>
+
+  <!-- SECTIONS -->
+  <section id="home" class="tab active">
+    <!-- Intro Section -->
+    <section class="intro">
+      <div class="intro-text">
+        <h2>Experience India's Heritage</h2>
+        <p>
+          <strong>Sanskriti</strong> is an evolving digital guide celebrating the soul of India — 
+          its monuments, traditions, and untold stories.  
+          Bringing every corner of India’s heritage to your fingertips.
+        </p>
+        <a href="#cards" class="explore-btn">Explore India ↓</a>
+      </div>
+    </section>
+    <!-- Search Bar -->
+    <div class="search-bar">
+     <input type="text" id="searchInput" placeholder="Search monuments or locations..." />
+    </div>
+    <!-- Filters -->
+    <nav class="filters">
+      <button class="active" data-type="All">All</button>
+      <button data-type="Popular">Popular</button>
+      <button data-type="Hidden Gem">Hidden Gems</button>
+    </nav>
+    <!-- Cards -->
+    <div id="cards" class="cards-container"></div>
+  </section>
+
+  <section id="about" class="tab">
+    <h2>About Sanskriti</h2>
+    <p>
+      <strong>Sanskriti</strong> is a digital heritage prototype designed to make India's culture and monuments accessible through modern technology.  
+      This platform is structured to scale nationally — connecting history, architecture, and art across India.
+    </p>
+    <p>
+      Our mission is to merge design, storytelling, and technology to preserve 
+      India’s cultural essence for future generations, promoting education and tourism alike.
+    </p>
+    <div class="about-team">
+      <p><strong>Developed By:</strong> Tanishka Dass ; Vrinda Bhatt</p>
+      </div>
+  </section>
+
+  <section id="feedback" class="tab feedback">
+    <h2>Feedback</h2>
+    <p>We’d love to hear your thoughts about Sanskriti!</p>
+    <form class="feedback-form" onsubmit="handleFeedback(event)">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <textarea id="message" placeholder="Your Feedback..." required></textarea>
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+
+  <footer>© 2025 Sanskriti | Built by: Espada</footer>
+
+  <!-- Popup detail modal -->
+  <div id="popup" class="popup">
+    <div class="popup-content">
+      <span class="close" title="Close">&times;</span>
+      <img id="popup-img" src="" alt="Site Image" />
+      <div class="popup-text">
+        <h2 id="popup-title"></h2>
+        <p id="popup-desc"></p>
+        <p id="popup-location" class="location"></p>
+      </div>
+      <div class="map-wrap" id="popup-map" style="margin-top:10px; text-align:center;">
+      </div>
+      <div id="popup-map-embed" class="map-container"></div>
+
+      <div id="popup-nearby" style="margin-top: 15px;"></div>
+      <!-- Small popup for nearby place -->
+      <div id="nearby-popup" 
+          style="display:none; position:fixed; top:50%; left:50%;
+                  transform:translate(-50%, -50%);
+                  background:#111; color:#fff; border-radius:12px;
+                  padding:20px; width:300px; max-width:90%;
+                  z-index:9999; box-shadow:0 4px 25px rgba(0,0,0,0.5);">
+        <span id="close-nearby" 
+              style="float:right; cursor:pointer; font-weight:bold; color:#f1c40f;">✖</span>
+        <h3 id="nearby-title" style="margin-bottom:8px;"></h3>
+        <p id="nearby-desc" style="font-size:14px; color:#ccc;"></p>
+        <div id="mini-map-area"></div>
+        <a id="nearby-map-link" target="_blank"
+          style="display:inline-block; margin-top:10px; color:#f1c40f; text-decoration:underline;">
+          🔗 View on Google Maps
+        </a>
+      </div>
+    </div>
+  </div>
+  <!-- Fullscreen Image Viewer -->
+  <div id="img-viewer" class="img-viewer">
+  <span class="close-img">&times;</span>
+  <img id="full-img" src="" alt="Full View">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
