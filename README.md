@@ -31,4 +31,4 @@ Then open http://localhost:8000.
 - `sites.json` — the 22 sites.
 - `assets/` — photos and the logo.
 
-Built by Tanishka Dass and Vrinda Bhatt.
+Built by Tanishka Dass.
